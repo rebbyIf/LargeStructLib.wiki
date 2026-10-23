@@ -1,3 +1,5 @@
+Here's a list of simple structures for this mod.
+
 Large Jigsaw Structures
 -------
 
@@ -39,5 +41,30 @@ Example definition:
   // Range from 0.0 to 1.0.
   // Optional
   "frequency": 1.0
+}
+```
+
+Multi Structures
+-------
+
+Allows you to combine multiple structures! Utilize two or more structure definitions and watch as they generate in order!
+
+Example Definition:
+```json5
+{
+  // ID for Multi Structures
+  "type": "largestructlib:multi",
+  // Standard fields for all structures
+  "biomes": "#minecraft:is_overworld",
+  "step": "raw_generation",
+  "spawn_overrides": {},
+  // Generates structures in order regardless of their
+  // individual step. Note structures that utilize 
+  // grid structure sets are incompatible with
+  // structures that do not.
+  "structures": [
+    "testing:density",
+    "testing:village"
+  ]
 }
 ```
