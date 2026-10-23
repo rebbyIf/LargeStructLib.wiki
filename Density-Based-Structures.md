@@ -30,4 +30,4 @@ Density Based Structures require their own page regarding how complex they are. 
 ```
 
 ## Values
-Values are the values detected from the density function along the grid.
+Values are the values detected from the density function along a grid.
