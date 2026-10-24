@@ -29,7 +29,7 @@ Density Based Structures require their own page regarding how complex they are. 
 }
 ```
 
-# Values
+#Values
 Values are the values detected from the density function. Represented by a key and value, they are utilized by the structures to detect if they generate or not. There are currently 3 types of values to detect for
 
 ## Default
