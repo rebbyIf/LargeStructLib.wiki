@@ -230,7 +230,7 @@ Currently there are four types of structure pieces, including:
 ## Grid
 The grid is a single list of value checks that represent the area that checks the density. Remember the keys for values? We use that here! Each key is placed in a grid that detects the density function provided. If all keys pass as true, the structure is placed. It is important to organize your keys. We place them in a grid as follows, with the maximum values for x, y, & z defined by the bounding size:
 
-
+![grid diagram](https://github.com/rebbyIf/LargeStructLib/blob/master/wiki_images/diagram.png)
 
 # Tips and Tricks.
 If you want to check for a single value along a plane or axis, define a single value check for it and fill the rest with a value check that encompasses the whole. For example, if you want to check for a specific value on the xy plane, you may want to define a "plane_for_value" check as so:
