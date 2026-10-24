@@ -1,6 +1,6 @@
 Density Based Structures require their own page regarding how complex they are. They utilize a single density function to generate their pieces.
 
-## Structure Definition
+# Structure Definition
 ```json5
 {
   // ID for Density Based Structures
@@ -120,7 +120,7 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
-  "grid": See grid...
+  "grid": See Grid...
 }
 ```
 
@@ -146,7 +146,7 @@ Currently there are four types of structure pieces, including:
   // Offset from the bounding size
   // to place the structure.
   "location": [1,1,1],
-  "grid": See grid...
+  "grid": See Grid...
 }
 ```
 
@@ -185,7 +185,7 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
-  "grid": See grid...
+  "grid": See Grid...
 }
 ```
 
@@ -223,9 +223,12 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
-  "grid": See grid...
+  "grid": See Grid...
 }
 ```
+
+## Grid
+The grid is a single list of [value](https://github.com/rebbyIf/LargeStructLib/wiki/Density-Based-Structures.md#Values) checks
 
 # Tips and Tricks.
 If you want to check for a single value along a plane or axis, define a single value check for it and fill the rest with a value check that encompasses the whole. For example, if you want to check for a specific value on the xy plane, you may want to define a "plane_for_value" check as so:
