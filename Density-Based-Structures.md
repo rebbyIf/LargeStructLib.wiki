@@ -30,4 +30,46 @@ Density Based Structures require their own page regarding how complex they are. 
 ```
 
 ## Values
-Values are the values detected from the density function along a grid.
+Values are the values detected from the density function. Represented by a key and value, they are utilized by the structures to detect if they generate or not. There are currently 3 types of values to detect for
+
+### Default
+Returns true if the density function at said location is within bounds.
+
+Definition:
+```json5
+"0": {
+  "type": "largestructlib:default",
+  "minimum": -10.0,
+  "maximum": -0.2
+},
+```
+
+### Axis for Value
+Returns true if any value detected by the density function along an axis is within bounds
+
+Definition:
+```json5
+"1": {
+  "type": "largestructlib:axis_for_value",
+  "minimum": 0.0,
+  "maximum": 0.4,
+  // Axis to check values. Either x, y, or z.
+  "axis": "y"
+}
+```
+
+### Plane for Value
+Same as axis but detects an entire plane.
+
+Definition:
+```json5
+"2": {
+  "type": "largestructlib:axis_for_value",
+  "minimum": 0.0,
+  "maximum": 0.4,
+  // Plane to check values. Either x, y, or z,
+  // with x checking yz plane, y checking xz plane,
+  // etc.
+  "axis": "y"
+}
+```
