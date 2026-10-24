@@ -228,7 +228,7 @@ Currently there are four types of structure pieces, including:
 ```
 
 ## Grid
-The grid is a single list of value checks that represent the area that checks the density. Remember the keys for values? We use that here! Each key is placed in a grid that detects the density function provided. If all keys pass as true, the structure is placed. It is important to organize your keys. We place them in a grid as follows, with the maximum values for x, y, & z defined by the bounding size:
+The grid is a single list of [value checks](https://github.com/rebbyIf/LargeStructLib/wiki/Density-Based-Structures#values) that represent the area that checks the density. Remember the keys for values? We use that here! Each key is placed in a grid that detects the density function provided. If all keys pass as true, the structure is placed. It is important to organize your keys. We place them in a grid as follows, with the maximum values for x, y, & z defined by the bounding size:
 
 ![grid diagram](https://github.com/rebbyIf/LargeStructLib/blob/master/wiki_images/diagram.png)
 
