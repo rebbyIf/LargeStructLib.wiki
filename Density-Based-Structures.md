@@ -106,7 +106,7 @@ Also supports sampling along an axis or plane with "largestructlib:multi_noise_a
       "minimum": -10.0,
       "maximum": -0.2
     }
-  }
+  },
   "structures": See in Structures...
 }
 ```
