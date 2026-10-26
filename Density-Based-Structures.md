@@ -68,6 +68,26 @@ Same as axis but detects an entire plane.
 }
 ```
 
+## Multi-Noise
+Allows sampling of other density functions! This vastly expands your options for structures! All frequencies detected must be true in order for it to work.
+```json5
+"h": {
+      "type": "largestructlib:multi_noise",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      // List of frequencies to detect
+      "frequencies": [
+        {
+          // Density function to sample from
+          "density_function": "testing:depth",
+          "minimum": -10.0,
+          "maximum": -0.2
+        }
+      ]
+    },
+```
+Also supports sampling along an axis or plane with "largestructlib:multi_noise_axis" & "largestructlib:multi_noise_plane" respectively.
+
 ## Example:
 
 ```json5
