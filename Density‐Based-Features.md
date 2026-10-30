@@ -5,6 +5,9 @@ Large Struct Lib also supports features! You can generate custom terrain as a fe
 {
   // ID of configured feature
   "type": "largestructlib:density_sampler",
+  // whenever the feature replaces non-air blocks. Optional.
+  // defaults to false.
+  "replace": false
   "config": {
     // Density function you are testing.
     "function": "testing:veins",
