@@ -1,4 +1,4 @@
-Density Based Structures require their own page regarding how complex they are. They utilize a single density function to generate their pieces.
+Density Based Structures require their own page regarding how complex they are. They utilize a single density function to generate their pieces. You would place them in data/[namespace]/worldgen/structure/ like any other structure definition!
 
 # Structure Definition
 ```json5
