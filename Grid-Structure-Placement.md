@@ -1,4 +1,4 @@
-Structure Set that places structures per chunk. Recommended to use with Large Jigsaw & Density Based Structures.
+Structure Set that places structures per chunk. Recommended to use with Large Jigsaw & Density Based Structures. You would place them in data/[namespace]/worldgen/structure_set/ like any other structure set definition!
 
 Example definition:
 ``` json5
