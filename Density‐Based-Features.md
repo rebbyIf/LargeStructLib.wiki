@@ -1,4 +1,4 @@
-Large Struct Lib also supports features! You can generate custom terrain as a feature, just remember to only have one instance per chunk! And try to prevent the position from being randomized, although this feature always generates at the lowest corner of the chunk.
+Large Struct Lib also supports features! You can generate custom terrain as a feature, just remember to only have one instance per chunk as part of the placed feature definition! And try to prevent the position from being randomized, although this feature always generates at the lowest corner of the chunk. You would place them in data/[namespace]/worldgen/configured_feature/ like any other configured feature definition!
 
 ### Example:
 ```json5
