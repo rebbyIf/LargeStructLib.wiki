@@ -1,4 +1,4 @@
-Here's a list of simple structures for this mod.
+Here's a list of simple structures for this mod. You would place them in data/[namespace]/worldgen/structure/ like any other structure definition!
 
 Large Jigsaw Structures
 -------
