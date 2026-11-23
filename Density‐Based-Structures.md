@@ -137,6 +137,14 @@ Currently there are four types of structure pieces, including:
   // Offset from the bounding size
   // to place the structure.
   "location": [1,1,1],
+  // Chance the structure spawns, with 1.0 being
+  // a 100% chance.
+  // Note rarity rolls applies the same to all
+  // structure pieces placed on the same block, so
+  // two structures on 0.5 rarity will have the first
+  // one always generate.
+  // Optional. Defaults to 1.0
+  "rarity": 1.0,
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
@@ -166,6 +174,14 @@ Currently there are four types of structure pieces, including:
   // Offset from the bounding size
   // to place the structure.
   "location": [1,1,1],
+  // Chance the structure spawns, with 1.0 being
+  // a 100% chance.
+  // Note rarity rolls applies the same to all
+  // structure pieces placed on the same block, so
+  // two structures on 0.5 rarity will have the first
+  // one always generate.
+  // Optional. Defaults to 1.0
+  "rarity": 1.0,
   "grid": See Grid...
 }
 ```
@@ -192,6 +208,13 @@ Currently there are four types of structure pieces, including:
   // how many layers are on this tower.
   "min_y": 0,
   "max_y": 6,
+  // Chance the structure spawns, with 1.0 being
+  // a 100% chance.
+  // Note rarity rolls applies the same to all
+  // structure pieces placed on the same block, so
+  // two structures on 0.5 rarity will have the first
+  // one always generate.
+  // Optional. Defaults to 1.0
   "rarity": 0.5,
   // Size of the grid to test.
   "bounding_size": [8,8,8],
@@ -230,6 +253,13 @@ Currently there are four types of structure pieces, including:
   // how many layers are on this tower.
   "min_y": 0,
   "max_y": 6,
+  // Chance the structure spawns, with 1.0 being
+  // a 100% chance.
+  // Note rarity rolls applies the same to all
+  // structure pieces placed on the same block, so
+  // two structures on 0.5 rarity will have the first
+  // one always generate.
+  // Optional. Defaults to 1.0
   "rarity": 0.5,
   // Size of the grid to test.
   "bounding_size": [8,8,8],
