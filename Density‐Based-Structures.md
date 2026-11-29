@@ -148,6 +148,11 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
+  // Rotation of the structure piece,
+  // either "none", "clockwise_90",
+  // "180", or "counterclockwise_90"
+  // Optional. Defaults to "none"
+  "rotation": "none"
   "grid": See Grid...
 }
 ```
@@ -182,6 +187,11 @@ Currently there are four types of structure pieces, including:
   // one always generate.
   // Optional. Defaults to 1.0
   "rarity": 1.0,
+  // Rotation of the structure piece,
+  // either "none", "clockwise_90",
+  // "180", or "counterclockwise_90"
+  // Optional. Defaults to "none"
+  "rotation": "none"
   "grid": See Grid...
 }
 ```
@@ -228,6 +238,11 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
+  // Rotation of the structure piece,
+  // either "none", "clockwise_90",
+  // "180", or "counterclockwise_90"
+  // Optional. Defaults to "none"
+  "rotation": "none"
   "grid": See Grid...
 }
 ```
@@ -273,6 +288,11 @@ Currently there are four types of structure pieces, including:
   // Optional y offset from the grid.
   // defaults to 0. 
   "y_offset": 1,
+  // Rotation of the structure piece,
+  // either "none", "clockwise_90",
+  // "180", or "counterclockwise_90"
+  // Optional. Defaults to "none"
+  "rotation": "none"
   "grid": See Grid...
 }
 ```
